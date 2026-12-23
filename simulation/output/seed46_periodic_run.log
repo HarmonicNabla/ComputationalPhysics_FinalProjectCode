@@ -1,0 +1,25 @@
+Starting cluster merger 'm30_seed46_periodic': 30000 stars, 8384 steps (5.0 Myr), boundary=periodic, r_c=0.058 pc
+  step   500/8384  t= 0.30 Myr  sep= 0.99 pc  flat=0.789  v/sigma=0.359  drift=0.09%  hits=0  (115s)
+  [Collision #1] t=0.479 Myr: 0.5+1.0 M_sun, r_p=0.91 R_sun (66% of contact), v_inf=6.5 km/s, 2E=42.6 (km/s)^2
+  step  1000/8384  t= 0.60 Myr  sep= 0.03 pc  flat=0.344  v/sigma=0.456  drift=0.20%  hits=1  (234s)
+  [Collision #2] t=0.711 Myr: 1.0+1.0 M_sun, r_p=1.08 R_sun (54% of contact), v_inf=14.6 km/s, 2E=212.1 (km/s)^2
+  step  1500/8384  t= 0.89 Myr  sep= 0.03 pc  flat=0.412  v/sigma=0.459  drift=0.21%  hits=2  (325s)
+  step  2000/8384  t= 1.19 Myr  sep= 0.02 pc  flat=0.392  v/sigma=0.450  drift=0.19%  hits=2  (416s)
+  step  2500/8384  t= 1.49 Myr  sep= 0.02 pc  flat=0.395  v/sigma=0.445  drift=0.22%  hits=2  (509s)
+  step  3000/8384  t= 1.79 Myr  sep= 0.02 pc  flat=0.376  v/sigma=0.448  drift=0.23%  hits=2  (603s)
+  step  3500/8384  t= 2.09 Myr  sep= 0.03 pc  flat=0.375  v/sigma=0.446  drift=0.27%  hits=2  (697s)
+  [Collision #3] t=2.237 Myr: 1.0+1.0 M_sun, r_p=1.79 R_sun (90% of contact), v_inf=18.7 km/s, 2E=348.2 (km/s)^2
+  step  4000/8384  t= 2.39 Myr  sep= 0.02 pc  flat=0.385  v/sigma=0.449  drift=0.29%  hits=3  (791s)
+  step  4500/8384  t= 2.68 Myr  sep= 0.02 pc  flat=0.386  v/sigma=0.445  drift=0.31%  hits=3  (885s)
+  [Collision #4] t=2.699 Myr: 1.0+1.0 M_sun, r_p=1.57 R_sun (78% of contact), v_inf=28.0 km/s, 2E=783.3 (km/s)^2
+  step  5000/8384  t= 2.98 Myr  sep= 0.02 pc  flat=0.361  v/sigma=0.444  drift=0.34%  hits=4  (990s)
+  [Collision #5] t=3.277 Myr: 0.5+1.0 M_sun, r_p=0.96 R_sun (70% of contact), v_inf=10.2 km/s, 2E=104.0 (km/s)^2
+  step  5500/8384  t= 3.28 Myr  sep= 0.01 pc  flat=0.368  v/sigma=0.445  drift=0.35%  hits=5  (1090s)
+  step  6000/8384  t= 3.58 Myr  sep= 0.02 pc  flat=0.356  v/sigma=0.439  drift=0.39%  hits=5  (1198s)
+  step  6500/8384  t= 3.88 Myr  sep= 0.02 pc  flat=0.347  v/sigma=0.440  drift=0.38%  hits=5  (1306s)
+  step  7000/8384  t= 4.17 Myr  sep= 0.01 pc  flat=0.365  v/sigma=0.438  drift=0.37%  hits=5  (1407s)
+  step  7500/8384  t= 4.47 Myr  sep= 0.01 pc  flat=0.347  v/sigma=0.437  drift=0.41%  hits=5  (1513s)
+  [Collision #6] t=4.721 Myr: 1.0+1.0 M_sun, r_p=0.49 R_sun (25% of contact), v_inf=16.8 km/s, 2E=283.2 (km/s)^2
+  step  8000/8384  t= 4.77 Myr  sep= 0.01 pc  flat=0.344  v/sigma=0.436  drift=0.39%  hits=6  (1620s)
+  step  8384/8384  t= 5.00 Myr  sep= 0.01 pc  flat=0.356  v/sigma=0.438  drift=0.43%  hits=6  (1702s)
+Cluster merger done in 1701.8s. Total real collisions logged: 6.

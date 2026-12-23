@@ -1,0 +1,115 @@
+Starting cluster merger 'm30_seed46': 30000 stars, 8384 steps (5.0 Myr), boundary=isolated, r_c=0.058 pc
+  [Collision #1] t=0.009 Myr: 1.0+1.0 M_sun, r_p=1.42 R_sun (71% of contact), v_inf=21.0 km/s, 2E=441.3 (km/s)^2
+  step   100/8384  t= 0.06 Myr  sep= 3.08 pc  flat=0.916  v/sigma=0.129  drift=0.07%  hits=1  (28s)
+  step   200/8384  t= 0.12 Myr  sep= 2.62 pc  flat=0.902  v/sigma=0.151  drift=0.06%  hits=1  (56s)
+  step   300/8384  t= 0.18 Myr  sep= 2.11 pc  flat=0.884  v/sigma=0.184  drift=0.06%  hits=1  (82s)
+  step   400/8384  t= 0.24 Myr  sep= 1.52 pc  flat=0.849  v/sigma=0.249  drift=0.08%  hits=1  (110s)
+  step   500/8384  t= 0.30 Myr  sep= 0.81 pc  flat=0.756  v/sigma=0.428  drift=0.08%  hits=1  (139s)
+  step   600/8384  t= 0.36 Myr  sep= 0.36 pc  flat=0.597  v/sigma=0.648  drift=0.12%  hits=1  (173s)
+  step   700/8384  t= 0.42 Myr  sep= 0.61 pc  flat=0.736  v/sigma=0.439  drift=0.16%  hits=1  (202s)
+  step   800/8384  t= 0.48 Myr  sep= 0.15 pc  flat=0.439  v/sigma=0.593  drift=0.11%  hits=1  (232s)
+  step   900/8384  t= 0.54 Myr  sep= 0.04 pc  flat=0.509  v/sigma=0.441  drift=0.14%  hits=1  (262s)
+  step  1000/8384  t= 0.60 Myr  sep= 0.03 pc  flat=0.328  v/sigma=0.444  drift=0.15%  hits=1  (285s)
+  step  1100/8384  t= 0.66 Myr  sep= 0.03 pc  flat=0.364  v/sigma=0.458  drift=0.15%  hits=1  (308s)
+  step  1200/8384  t= 0.72 Myr  sep= 0.02 pc  flat=0.394  v/sigma=0.448  drift=0.17%  hits=1  (332s)
+  step  1300/8384  t= 0.78 Myr  sep= 0.02 pc  flat=0.381  v/sigma=0.447  drift=0.15%  hits=1  (353s)
+  step  1400/8384  t= 0.83 Myr  sep= 0.02 pc  flat=0.393  v/sigma=0.451  drift=0.18%  hits=1  (374s)
+  step  1500/8384  t= 0.89 Myr  sep= 0.03 pc  flat=0.416  v/sigma=0.459  drift=0.19%  hits=1  (401s)
+  step  1600/8384  t= 0.95 Myr  sep= 0.03 pc  flat=0.400  v/sigma=0.446  drift=0.21%  hits=1  (426s)
+  step  1700/8384  t= 1.01 Myr  sep= 0.01 pc  flat=0.393  v/sigma=0.444  drift=0.18%  hits=1  (468s)
+  step  1800/8384  t= 1.07 Myr  sep= 0.02 pc  flat=0.389  v/sigma=0.446  drift=0.23%  hits=1  (494s)
+  step  1900/8384  t= 1.13 Myr  sep= 0.02 pc  flat=0.399  v/sigma=0.447  drift=0.23%  hits=1  (516s)
+  step  2000/8384  t= 1.19 Myr  sep= 0.02 pc  flat=0.397  v/sigma=0.442  drift=0.25%  hits=1  (539s)
+  [Collision #2] t=1.214 Myr: 1.0+1.0 M_sun, r_p=0.20 R_sun (10% of contact), v_inf=15.5 km/s, 2E=240.0 (km/s)^2
+  step  2100/8384  t= 1.25 Myr  sep= 0.02 pc  flat=0.392  v/sigma=0.438  drift=0.23%  hits=2  (562s)
+  step  2200/8384  t= 1.31 Myr  sep= 0.02 pc  flat=0.394  v/sigma=0.445  drift=0.25%  hits=2  (587s)
+  step  2300/8384  t= 1.37 Myr  sep= 0.02 pc  flat=0.403  v/sigma=0.441  drift=0.25%  hits=2  (612s)
+  step  2400/8384  t= 1.43 Myr  sep= 0.02 pc  flat=0.401  v/sigma=0.439  drift=0.25%  hits=2  (637s)
+  step  2500/8384  t= 1.49 Myr  sep= 0.02 pc  flat=0.407  v/sigma=0.443  drift=0.25%  hits=2  (660s)
+  step  2600/8384  t= 1.55 Myr  sep= 0.02 pc  flat=0.389  v/sigma=0.449  drift=0.25%  hits=2  (684s)
+  step  2700/8384  t= 1.61 Myr  sep= 0.02 pc  flat=0.383  v/sigma=0.446  drift=0.27%  hits=2  (708s)
+  step  2800/8384  t= 1.67 Myr  sep= 0.02 pc  flat=0.399  v/sigma=0.447  drift=0.26%  hits=2  (731s)
+  step  2900/8384  t= 1.73 Myr  sep= 0.02 pc  flat=0.385  v/sigma=0.444  drift=0.28%  hits=2  (754s)
+  step  3000/8384  t= 1.79 Myr  sep= 0.02 pc  flat=0.378  v/sigma=0.440  drift=0.28%  hits=2  (779s)
+  step  3100/8384  t= 1.85 Myr  sep= 0.02 pc  flat=0.388  v/sigma=0.449  drift=0.29%  hits=2  (805s)
+  step  3200/8384  t= 1.91 Myr  sep= 0.02 pc  flat=0.387  v/sigma=0.444  drift=0.30%  hits=2  (827s)
+  step  3300/8384  t= 1.97 Myr  sep= 0.02 pc  flat=0.389  v/sigma=0.437  drift=0.30%  hits=2  (852s)
+  step  3400/8384  t= 2.03 Myr  sep= 0.02 pc  flat=0.396  v/sigma=0.439  drift=0.28%  hits=2  (875s)
+  step  3500/8384  t= 2.09 Myr  sep= 0.02 pc  flat=0.401  v/sigma=0.442  drift=0.30%  hits=2  (899s)
+  step  3600/8384  t= 2.15 Myr  sep= 0.02 pc  flat=0.382  v/sigma=0.445  drift=0.31%  hits=2  (923s)
+  step  3700/8384  t= 2.21 Myr  sep= 0.02 pc  flat=0.391  v/sigma=0.440  drift=0.32%  hits=2  (948s)
+  step  3800/8384  t= 2.27 Myr  sep= 0.02 pc  flat=0.383  v/sigma=0.446  drift=0.32%  hits=2  (972s)
+  step  3900/8384  t= 2.33 Myr  sep= 0.02 pc  flat=0.383  v/sigma=0.441  drift=0.31%  hits=2  (997s)
+  step  4000/8384  t= 2.39 Myr  sep= 0.03 pc  flat=0.375  v/sigma=0.446  drift=0.31%  hits=2  (1022s)
+  step  4100/8384  t= 2.45 Myr  sep= 0.02 pc  flat=0.384  v/sigma=0.441  drift=0.32%  hits=2  (1049s)
+  step  4200/8384  t= 2.50 Myr  sep= 0.02 pc  flat=0.381  v/sigma=0.443  drift=0.32%  hits=2  (1072s)
+  step  4300/8384  t= 2.56 Myr  sep= 0.02 pc  flat=0.374  v/sigma=0.445  drift=0.33%  hits=2  (1098s)
+  step  4400/8384  t= 2.62 Myr  sep= 0.02 pc  flat=0.375  v/sigma=0.437  drift=0.32%  hits=2  (1126s)
+  step  4500/8384  t= 2.68 Myr  sep= 0.02 pc  flat=0.378  v/sigma=0.454  drift=0.33%  hits=2  (1152s)
+  step  4600/8384  t= 2.74 Myr  sep= 0.02 pc  flat=0.377  v/sigma=0.434  drift=0.33%  hits=2  (1175s)
+  [Collision #3] t=2.800 Myr: 1.0+1.0 M_sun, r_p=0.66 R_sun (33% of contact), v_inf=21.4 km/s, 2E=458.3 (km/s)^2
+  step  4700/8384  t= 2.80 Myr  sep= 0.02 pc  flat=0.375  v/sigma=0.438  drift=0.32%  hits=3  (1196s)
+  step  4800/8384  t= 2.86 Myr  sep= 0.02 pc  flat=0.377  v/sigma=0.445  drift=0.32%  hits=3  (1217s)
+  step  4900/8384  t= 2.92 Myr  sep= 0.02 pc  flat=0.389  v/sigma=0.442  drift=0.33%  hits=3  (1240s)
+  step  5000/8384  t= 2.98 Myr  sep= 0.02 pc  flat=0.366  v/sigma=0.437  drift=0.32%  hits=3  (1263s)
+  step  5100/8384  t= 3.04 Myr  sep= 0.02 pc  flat=0.368  v/sigma=0.440  drift=0.31%  hits=3  (1286s)
+  step  5200/8384  t= 3.10 Myr  sep= 0.02 pc  flat=0.371  v/sigma=0.445  drift=0.32%  hits=3  (1311s)
+  step  5300/8384  t= 3.16 Myr  sep= 0.03 pc  flat=0.369  v/sigma=0.439  drift=0.33%  hits=3  (1337s)
+  step  5400/8384  t= 3.22 Myr  sep= 0.02 pc  flat=0.371  v/sigma=0.445  drift=0.33%  hits=3  (1361s)
+  step  5500/8384  t= 3.28 Myr  sep= 0.01 pc  flat=0.376  v/sigma=0.445  drift=0.31%  hits=3  (1385s)
+  step  5600/8384  t= 3.34 Myr  sep= 0.02 pc  flat=0.374  v/sigma=0.437  drift=0.33%  hits=3  (1409s)
+  step  5700/8384  t= 3.40 Myr  sep= 0.02 pc  flat=0.372  v/sigma=0.438  drift=0.35%  hits=3  (1432s)
+  step  5800/8384  t= 3.46 Myr  sep= 0.02 pc  flat=0.375  v/sigma=0.438  drift=0.34%  hits=3  (1456s)
+  step  5900/8384  t= 3.52 Myr  sep= 0.02 pc  flat=0.368  v/sigma=0.440  drift=0.33%  hits=3  (1483s)
+  step  6000/8384  t= 3.58 Myr  sep= 0.02 pc  flat=0.380  v/sigma=0.441  drift=0.34%  hits=3  (1508s)
+  step  6100/8384  t= 3.64 Myr  sep= 0.02 pc  flat=0.370  v/sigma=0.437  drift=0.34%  hits=3  (1535s)
+  step  6200/8384  t= 3.70 Myr  sep= 0.03 pc  flat=0.369  v/sigma=0.436  drift=0.34%  hits=3  (1564s)
+  step  6300/8384  t= 3.76 Myr  sep= 0.02 pc  flat=0.372  v/sigma=0.432  drift=0.33%  hits=3  (1590s)
+  step  6400/8384  t= 3.82 Myr  sep= 0.02 pc  flat=0.373  v/sigma=0.442  drift=0.35%  hits=3  (1615s)
+  step  6500/8384  t= 3.88 Myr  sep= 0.02 pc  flat=0.366  v/sigma=0.432  drift=0.34%  hits=3  (1642s)
+  step  6600/8384  t= 3.94 Myr  sep= 0.02 pc  flat=0.370  v/sigma=0.434  drift=0.34%  hits=3  (1667s)
+  step  6700/8384  t= 4.00 Myr  sep= 0.02 pc  flat=0.346  v/sigma=0.434  drift=0.34%  hits=3  (1694s)
+  step  6800/8384  t= 4.06 Myr  sep= 0.02 pc  flat=0.379  v/sigma=0.440  drift=0.34%  hits=3  (1719s)
+  step  6900/8384  t= 4.12 Myr  sep= 0.01 pc  flat=0.364  v/sigma=0.439  drift=0.34%  hits=3  (1748s)
+  step  7000/8384  t= 4.17 Myr  sep= 0.02 pc  flat=0.365  v/sigma=0.428  drift=0.33%  hits=3  (1774s)
+  step  7100/8384  t= 4.23 Myr  sep= 0.02 pc  flat=0.363  v/sigma=0.439  drift=0.35%  hits=3  (1801s)
+  step  7200/8384  t= 4.29 Myr  sep= 0.01 pc  flat=0.365  v/sigma=0.443  drift=0.32%  hits=3  (1829s)
+  [Collision #4] t=4.304 Myr: 0.5+1.0 M_sun, r_p=1.33 R_sun (97% of contact), v_inf=6.0 km/s, 2E=35.8 (km/s)^2
+  step  7300/8384  t= 4.35 Myr  sep= 0.02 pc  flat=0.363  v/sigma=0.428  drift=0.33%  hits=4  (1856s)
+  [Collision #5] t=4.379 Myr: 1.0+1.0 M_sun, r_p=1.07 R_sun (54% of contact), v_inf=12.3 km/s, 2E=152.0 (km/s)^2
+  step  7400/8384  t= 4.41 Myr  sep= 0.02 pc  flat=0.353  v/sigma=0.431  drift=0.33%  hits=5  (1893s)
+  step  7500/8384  t= 4.47 Myr  sep= 0.02 pc  flat=0.360  v/sigma=0.438  drift=0.31%  hits=5  (1927s)
+  step  7600/8384  t= 4.53 Myr  sep= 0.02 pc  flat=0.354  v/sigma=0.432  drift=0.33%  hits=5  (1952s)
+  [Collision #6] t=4.586 Myr: 1.0+0.5 M_sun, r_p=0.17 R_sun (12% of contact), v_inf=12.7 km/s, 2E=160.3 (km/s)^2
+  step  7700/8384  t= 4.59 Myr  sep= 0.02 pc  flat=0.363  v/sigma=0.427  drift=0.35%  hits=6  (1980s)
+  step  7800/8384  t= 4.65 Myr  sep= 0.02 pc  flat=0.346  v/sigma=0.428  drift=0.34%  hits=6  (2006s)
+  [Collision #7] t=4.674 Myr: 1.0+1.0 M_sun, r_p=0.90 R_sun (45% of contact), v_inf=18.4 km/s, 2E=338.9 (km/s)^2
+  step  7900/8384  t= 4.71 Myr  sep= 0.02 pc  flat=0.378  v/sigma=0.426  drift=0.34%  hits=7  (2034s)
+  step  8000/8384  t= 4.77 Myr  sep= 0.02 pc  flat=0.355  v/sigma=0.431  drift=0.34%  hits=7  (2057s)
+  step  8100/8384  t= 4.83 Myr  sep= 0.01 pc  flat=0.371  v/sigma=0.435  drift=0.35%  hits=7  (2086s)
+  [Collision #8] t=4.849 Myr: 0.5+1.0 M_sun, r_p=1.05 R_sun (76% of contact), v_inf=31.7 km/s, 2E=1003.5 (km/s)^2
+  [Collision #9] t=4.865 Myr: 0.5+1.0 M_sun, r_p=1.13 R_sun (82% of contact), v_inf=14.2 km/s, 2E=202.2 (km/s)^2
+  step  8200/8384  t= 4.89 Myr  sep= 0.01 pc  flat=0.359  v/sigma=0.430  drift=0.33%  hits=9  (2112s)
+  step  8300/8384  t= 4.95 Myr  sep= 0.02 pc  flat=0.355  v/sigma=0.439  drift=0.34%  hits=9  (2136s)
+  step  8384/8384  t= 5.00 Myr  sep= 0.02 pc  flat=0.368  v/sigma=0.439  drift=0.35%  hits=9  (2160s)
+Cluster merger done in 2159.6s. Total real collisions logged: 9.
+  Settling new 1.0 M_sun star (7499 points)...
+Replaying Collision #1 (1.00+1.00 M_sun, r_p=1.42 R_sun, v_inf=21.0 km/s, 2E=441.3) up to 20.0 h at 7500 pts/star...
+  Done Hit #1 [BOUND BINARY after 20.0 h, end sep=19.77 R_sun, E_orb=-0.057] in 812s (3369 steps): esc=0.00%, drift=0.002%
+Replaying Collision #2 (1.00+1.00 M_sun, r_p=0.20 R_sun, v_inf=15.5 km/s, 2E=240.0) up to 20.0 h at 7500 pts/star...
+  Done Hit #2 [MERGED at 4.8 h] in 248s (1128 steps): M_rem=1.916 M_sun (esc 4.22%), r90=1.32 R_sun, kick=0.09 km/s, drift=0.068%
+Replaying Collision #3 (1.00+1.00 M_sun, r_p=0.66 R_sun, v_inf=21.4 km/s, 2E=458.3) up to 20.0 h at 7500 pts/star...
+  Done Hit #3 [MERGED at 12.0 h] in 504s (2315 steps): M_rem=1.958 M_sun (esc 2.09%), r90=1.99 R_sun, kick=0.14 km/s, drift=0.075%
+  Settling new 0.5 M_sun star (7500 points)...
+Replaying Collision #4 (0.50+1.00 M_sun, r_p=1.33 R_sun, v_inf=6.0 km/s, 2E=35.8) up to 20.0 h at 7500 pts/star...
+  Done Hit #4 [BOUND BINARY after 20.0 h, end sep=20.12 R_sun, E_orb=-0.023] in 986s (5190 steps): esc=0.00%, drift=0.000%
+Replaying Collision #5 (1.00+1.00 M_sun, r_p=1.07 R_sun, v_inf=12.3 km/s, 2E=152.0) up to 20.0 h at 7500 pts/star...
+  Done Hit #5 [BOUND BINARY after 20.0 h, end sep=7.82 R_sun, E_orb=-0.186] in 635s (3084 steps): esc=0.02%, drift=0.004%
+Replaying Collision #6 (1.00+0.50 M_sun, r_p=0.17 R_sun, v_inf=12.7 km/s, 2E=160.3) up to 20.0 h at 7500 pts/star...
+  Done Hit #6 [MERGED at 4.3 h] in 344s (1627 steps): M_rem=1.436 M_sun (esc 4.30%), r90=1.00 R_sun, kick=12.03 km/s, drift=0.036%
+Replaying Collision #7 (1.00+1.00 M_sun, r_p=0.90 R_sun, v_inf=18.4 km/s, 2E=338.9) up to 20.0 h at 7500 pts/star...
+  Done Hit #7 [MERGED at 20.0 h] in 751s (3408 steps): M_rem=1.971 M_sun (esc 1.43%), r90=1.88 R_sun, kick=0.05 km/s, drift=0.066%
+Replaying Collision #8 (0.50+1.00 M_sun, r_p=1.05 R_sun, v_inf=31.7 km/s, 2E=1003.5) up to 20.0 h at 7500 pts/star...
+  Done Hit #8 [BOUND BINARY after 20.0 h, end sep=14.20 R_sun, E_orb=-0.095] in 1109s (5351 steps): esc=0.03%, drift=0.001%
+Replaying Collision #9 (0.50+1.00 M_sun, r_p=1.13 R_sun, v_inf=14.2 km/s, 2E=202.2) up to 20.0 h at 7500 pts/star...
+  Done Hit #9 [BOUND BINARY after 20.0 h, end sep=16.77 R_sun, E_orb=-0.066] in 1021s (5156 steps): esc=0.01%, drift=0.001%

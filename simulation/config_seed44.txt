@@ -1,0 +1,20 @@
+# Option A — Production Cluster Run (Seed 44)
+run_name = m30_seed44
+random_seed = 44
+
+stars_per_cluster = 15000
+plummer_scale_pc = 0.09
+cluster_cutoff_pc = 1.50
+initial_separation_pc = 3.50
+pericenter_pc = 0.18
+approach_speed_fraction = 0.90
+
+duration_myr = 5.0
+time_step_code = 0.004
+save_frame_every = 20
+boundary_mode = isolated
+
+sph_points_per_star = 7500
+sph_max_hours = 20.0
+sph_post_merge_hours = 2.5
+sph_frame_interval_hours = 0.10

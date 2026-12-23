@@ -1,0 +1,38 @@
+# ==============================================================================
+# Simulation Parameters (Plain-Text Input File)
+# ==============================================================================
+# Edit these values to change the cluster merger or star-collision simulations.
+# Lines starting with '#' are comments and are ignored by config_io.py.
+
+# --- Run label & random seed ---
+run_name = m30_merger
+random_seed = 42
+
+# --- Globular cluster initial conditions (dense core-collapsed globular cluster) ---
+# Each cluster is a Plummer sphere with 60% Sun-like stars (1.0 M_sun, 1.0 R_sun)
+# and 40% half-mass stars (0.5 M_sun, 0.37 R_sun).
+# Core radius is r_c = 0.6436 * plummer_scale_pc (~0.058 pc for 0.09 pc,
+# comparable to the core scale of dense globular clusters such as M30).
+stars_per_cluster = 15000
+plummer_scale_pc = 0.09
+cluster_cutoff_pc = 1.50
+initial_separation_pc = 3.50
+pericenter_pc = 0.18
+approach_speed_fraction = 0.90
+
+# --- Cluster time integration & gravity solver ---
+# boundary_mode: "isolated" (zero-padded FFT, Phi -> 0 at infinity)
+#             or "periodic" (true periodic Ewald-split -4*pi*G*exp(-k^2 s^2)/k^2)
+duration_myr = 5.0
+time_step_code = 0.004
+save_frame_every = 20
+boundary_mode = isolated
+
+# --- 3D star-collision gas replays (SPH) ---
+# Selected from convergence_study/ (N = 7,500 points/star knee; >= 1,000 required).
+# Each collision runs until the two cores merge and settle for sph_post_merge_hours,
+# or until sph_max_hours is reached (unmerged grazing hits are flagged honestly).
+sph_points_per_star = 7500
+sph_max_hours = 20.0
+sph_post_merge_hours = 2.5
+sph_frame_interval_hours = 0.10
